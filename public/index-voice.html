@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grinch Chatbot – Con Voz Azure AI</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎄 El Grinch Español 🎸</h1>
+            <p class="subtitle">¡ODIO LA NAVIDAD, OLÉ!</p>
+            <p class="subtitle-small">Habla o escribe - El Grinch responderá con voz Azure AI.</p>
+        </header>
+
+        <div class="chat-container">
+            <div id="chatMessages" class="chat-messages">
+                <div class="message bot-message">
+                    <strong>El Grinch:</strong> ¡Bah! ¿Qué quieres ahora? Si es para hablar de esa horrible Navidad, ¡prepárate para mi mal humor, olé! 😠🎸
+                </div>
+            </div>
+
+            <div class="input-container">
+                <button id="micBtn" title="Hablar con el Grinch">🎤</button>
+                <input 
+                    type="text" 
+                    id="userInput" 
+                    placeholder="Escribe tu mensaje aquí..."
+                    autocomplete="off"
+                />
+                <button id="sendBtn">Enviar</button>
+                <button id="voiceToggle" title="Activar/Desactivar voz">🔊</button>
+            </div>
+
+            <p class="info-text">
+                🎤 Haz clic en el micrófono para hablar | 🎸 El Grinch responderá con voz Azure AI Neural
+            </p>
+        </div>
+
+        <div id="status" class="status"></div>
+    </div>
+
+    <script src="https://aka.ms/csspeech/jsbrowserpackageraw"></script>
+    <script src="script.js"></script>
+</body>
+</html>

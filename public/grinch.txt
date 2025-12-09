@@ -1,0 +1,1 @@
+Image saved as base64 - will need to be converted to actual image file
