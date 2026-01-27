@@ -4,6 +4,9 @@
 
 Chatbot del Grinch para el hackathon de Microsoft. Cuando hablas de Navidad, el bot responde con sarcasmo y mal humor, pero siempre de forma segura y divertida.
 
+![IMG_9589](https://github.com/user-attachments/assets/627d7b98-4411-409d-87b6-b4d18e9ce7df)
+
+
 ## 🚀 Inicio Rápido (2 horas)
 
 ### 1. Instalar Dependencias
