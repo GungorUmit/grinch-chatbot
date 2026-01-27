@@ -6,6 +6,8 @@ Chatbot del Grinch para el hackathon de Microsoft. Cuando hablas de Navidad, el 
 
 ![IMG_9589](https://github.com/user-attachments/assets/627d7b98-4411-409d-87b6-b4d18e9ce7df)
 
+![IMG_9590 (1)](https://github.com/user-attachments/assets/58055614-f2bd-46c6-aba7-bdc0886c798d)
+
 
 ## 🚀 Inicio Rápido (2 horas)
 
